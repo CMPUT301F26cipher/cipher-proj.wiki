@@ -1,6 +1,7 @@
 Welcome to the cipher-proj wiki!
 
 ## Members
-Madison Levy
+Madison, Shira, Justin, Neth, Hye-Sung, Sofia, Bailey
 
 ## Documentation
+
