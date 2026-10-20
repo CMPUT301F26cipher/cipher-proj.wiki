@@ -11,3 +11,4 @@ Madison, Shira, Justin, Neth, Hye-Sung, Sofia, Bailey
 ## Meeting Notes
 
 ## Collaboration
+[Team Contributions and Acknowledgements](https://github.com/CMPUT301F26cipher/cipher-proj/tree/main/collaboration)
