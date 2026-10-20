@@ -8,6 +8,6 @@ Madison, Shira, Justin, Neth, Hye-Sung, Sofia, Bailey
 * [CRC Cards](CRC-Cards)
 * [User Interface Mockups and Storyboard Sequences](User-Interface-Mockups-and-Storyboard-Sequences)
 
-##Meeting Notes
+## Meeting Notes
 
-##Collaboration
+## Collaboration
