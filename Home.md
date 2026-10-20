@@ -12,3 +12,6 @@ Madison, Shira, Justin, Neth, Hye-Sung, Sofia, Bailey
 
 ## Collaboration
 [Team Contributions and Acknowledgements](https://github.com/CMPUT301F26cipher/cipher-proj/tree/main/collaboration)
+[Product Backlog Draft](https://github.com/CMPUT301F26cipher/cipher-proj/blob/main/collaboration/CMPUT301F26cipher-Product-Backlog-Draft.pdf)
+[CRC Cards Draft] ()
+[UI Mockup Draft] ()
