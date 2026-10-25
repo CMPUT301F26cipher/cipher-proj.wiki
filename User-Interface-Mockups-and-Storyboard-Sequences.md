@@ -4,7 +4,7 @@ https://www.figma.com/proto/rwvsDIsdIx926pityXHw9o/Campsite-App-301?node-id=0-1&
 
 
 
-<img width="200" height="200" alt="Entire Figma Design" src="https://github.com/user-attachments/assets/c328f72c-884f-4372-99ea-32f7e1fb8e0a" />
+[Figma Files](https://github.com/CMPUT301F26cipher/cipher-proj/tree/main/wiki-images/Figma)
 
 
-[UI Planning.pdf](https://github.com/user-attachments/files/33743091/UI.Planning.pdf)
+[UI Planning.pdf](https://github.com/CMPUT301F26cipher/cipher-proj/tree/main/wiki-images/Figma/Storyboard%20Sequences%20and%20drafts)
