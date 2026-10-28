@@ -5,7 +5,7 @@ Madison, Shira, Justin, Neth, Hye-Sung, Sofia, Bailey
 
 ## Documentation
 * [Product Backlog](https://github.com/orgs/CMPUT301F26cipher/projects/3/views/1)
-* [CRC Cards](https://github.com/CMPUT301F26cipher/cipher-proj/tree/main/doc/wiki-images/CRC-Cards)
+* [CRC Cards](CRC)
 * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F26cipher/cipher-proj/tree/main/doc/wiki-images/Figma/Storyboard%20Sequences%20and%20drafts)
 
 ## Meeting Notes
