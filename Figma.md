@@ -40,4 +40,5 @@
 ### Storyboard Sequences and drafts
 
 - [UI Planning.pdf](https://github.com/CMPUT301F26cipher/cipher-proj/blob/uml/doc/wiki-images/Figma/Storyboard%20Sequences%20and%20drafts/UI%20Planning.pdf)
+- [Figma files](https://github.com/CMPUT301F26cipher/cipher-proj/tree/main/doc/wiki-images/Figma)
 <!-- images:end -->
