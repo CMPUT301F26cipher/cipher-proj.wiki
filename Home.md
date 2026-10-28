@@ -7,6 +7,7 @@ Madison, Shira, Justin, Neth, Hye-Sung, Sofia, Bailey
 * [Product Backlog](https://github.com/orgs/CMPUT301F26cipher/projects/3/views/1)
 * [CRC Cards](CRC)
 * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F26cipher/cipher-proj/tree/main/doc/wiki-images/Figma/Storyboard%20Sequences%20and%20drafts)
+*[UML Class Diagrams](UML)
 
 ## Meeting Notes
 * [October 20 2026](https://github.com/CMPUT301F26cipher/cipher-proj/blob/main/collaboration/meeting_notes_Oct_20_2026.txt)
