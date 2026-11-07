@@ -3,7 +3,7 @@
 
 ### Entire Figma Design
 
-![Entire Figma Design.png](https://github.com/CMPUT301F26cipher/cipher-proj/raw/uml/doc/wiki-images/Figma/Entire%20Figma%20Design/Entire%20Figma%20Design.png)
+![Entire Figma Design.png](https://github.com/CMPUT301F26cipher/cipher-proj/blob/main/doc/wiki-images/Figma/Entire%20Figma%20Design/Entire%20Figma%20Design.png)
 
 ### Sections
 
