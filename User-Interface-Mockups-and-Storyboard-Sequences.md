@@ -31,7 +31,7 @@
 
 ![Reserve Spot.png](https://github.com/CMPUT301F26cipher/cipher-proj/raw/uml/doc/wiki-images/Figma/Sections/Reserve%20Spot.png)
 
-![Signup.png](https://github.com/CMPUT301F26cipher/cipher-proj/raw/uml/doc/wiki-images/Figma/Sections/Signup.png)
+![Signup.png](https://github.com/CMPUT301F26cipher/cipher-proj/blob/main/doc/wiki-images/Figma/Sections/Signup.png)
 
 ![Terms and Conditions.png](https://github.com/CMPUT301F26cipher/cipher-proj/raw/uml/doc/wiki-images/Figma/Sections/Terms%20and%20Conditions.png)
 
