@@ -14,8 +14,9 @@ Meeting Minutes
 
 Project Part 3
 * [[UML]]
+* [Final Figma Design](https://github.com/CMPUT301F26cipher/cipher-proj/blob/main/doc/wiki-images/Figma/Entire%20Figma%20Design/Entire%20Figma%20Design.png)
 
 
 Project Part 2
 * [[CRC]]
-* [[Figma]]
+* [Figma Design](https://github.com/CMPUT301F26cipher/cipher-proj/blob/main/doc/wiki-images/Figma/Entire%20Figma%20Design/Entire%20Figma%20Design.png)
