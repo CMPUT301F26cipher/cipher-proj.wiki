@@ -13,7 +13,7 @@ Meeting Minutes
 <!-- meetings:end -->
 
 Documentation:
-- Database (https://github.com/CMPUT301F26cipher/cipher-proj/blob/main/CipherAppProject/app/src/main/java/com/example/cipherappproject/database/Database_Documentation.md)
+- [Database](https://github.com/CMPUT301F26cipher/cipher-proj/blob/main/CipherAppProject/app/src/main/java/com/example/cipherappproject/database/Database_Documentation.md)
 
 Project Part 3
 * [[UML]]
