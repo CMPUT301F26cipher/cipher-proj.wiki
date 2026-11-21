@@ -12,14 +12,10 @@ Meeting Minutes
 * [meeting_notes_Oct_20_2026](https://github.com/CMPUT301F26cipher/cipher-proj/blob/uml/doc/meeting-notes/meeting_notes_Oct_20_2026.md)
 <!-- meetings:end -->
 
-Documentation:
-- [Database](https://github.com/CMPUT301F26cipher/cipher-proj/blob/main/CipherAppProject/app/src/main/java/com/example/cipherappproject/database/Database_Documentation.md)
-
 Project Part 3
 * [[UML]]
-* [Final Figma Design](https://github.com/CMPUT301F26cipher/cipher-proj/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
 
 
 Project Part 2
 * [[CRC]]
-* [Figma Design](https://github.com/CMPUT301F26cipher/cipher-proj/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
+* [[Figma]]
